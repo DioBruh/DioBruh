@@ -1,7 +1,7 @@
-### Hi people 👋
+### Fala galera!!!!! 👋
 <p align="center">
  <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/PC.gif"width="30px">
-  <span>My name is DIO-BRANDO. I'm 21 years old and I'm Full stack developer and ethical hacker.</span><br>
-  <span>My favorite languages are between c++, ruby, c, c#. Currently my favorite language is C.
+  <span>Sou o DIO-BRANDO (ou diobruh). Tenho 21 anos e sou um Hacker-Ético (e muito fã de system of a down)</span><br>
+  <span>Minha linguagem favorita é qualquer uma que eu tiver vontade de fazer algo nela.
 <br><br></span>
 </p>
